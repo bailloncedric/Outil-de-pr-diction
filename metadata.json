@@ -1,0 +1,5 @@
+{
+  "name": "Outil de prédiction",
+  "description": "Une application web pour encoder des données saisonnières dans un tableau.",
+  "requestFramePermissions": []
+}

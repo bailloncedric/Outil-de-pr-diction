@@ -1,0 +1,48 @@
+import { YearData } from '../types';
+
+export const STATIC_HISTORICAL_DATA: { [assetId: string]: YearData[] } = {
+  'bitcoin': [
+    { year: 2023, months: { janvier: 39.9, février: -0.1, mars: 23.0, avril: -2.8, mai: -7.6, juin: 12.2, juillet: -4.0, août: -11.3, septembre: 3.9, octobre: 28.5, novembre: 9.0, décembre: 12.3 } },
+    { year: 2022, months: { janvier: -16.9, février: 12.2, mars: 5.6, avril: -17.2, mai: -15.7, juin: -37.3, juillet: 16.8, août: -14.1, septembre: -3.1, octobre: 5.5, novembre: -16.2, décembre: -3.5 } },
+    { year: 2021, months: { janvier: 14.2, février: 36.3, mars: 29.3, avril: -1.7, mai: -35.4, juin: -5.9, juillet: 18.2, août: 13.2, septembre: -7.1, octobre: 40.0, novembre: -7.1, décembre: -18.8 } },
+    { year: 2020, months: { janvier: 29.9, février: -8.3, mars: -25.0, avril: 34.2, mai: 9.9, juin: -3.3, juillet: 24.0, août: 3.0, septembre: -7.5, octobre: 27.7, novembre: 42.9, décembre: 47.7 } },
+    { year: 2019, months: { janvier: -7.2, février: 11.0, mars: 7.3, avril: 29.3, mai: 61.8, juin: 25.9, juillet: -7.0, août: -4.8, septembre: -13.7, octobre: 10.3, novembre: -17.5, décembre: 5.3 } },
+    { year: 2018, months: { janvier: -28.2, février: 3.5, mars: -35.2, avril: 32.7, mai: -18.7, juin: -14.7, juillet: 21.6, août: -9.5, septembre: -5.7, octobre: -4.3, novembre: -36.5, décembre: -7.8 } },
+    { year: 2017, months: { janvier: 1.6, février: 24.2, mars: -8.9, avril: 33.7, mai: 66.8, juin: 11.2, juillet: 18.0, août: 64.9, septembre: -19.7, octobre: 56.5, novembre: 54.2, décembre: 40.7 } },
+    { year: 2016, months: { janvier: -12.4, février: 8.5, mars: -3.8, avril: 7.7, mai: 18.9, juin: 27.6, juillet: -9.5, août: -7.0, septembre: 6.4, octobre: 14.7, novembre: 5.9, décembre: 30.2 } },
+    { year: 2015, months: { janvier: -32.6, février: 22.3, mars: -8.1, avril: -5.0, mai: 2.7, juin: 17.6, juillet: 12.1, août: -17.0, septembre: 3.8, octobre: 33.4, novembre: 20.3, décembre: 14.1 } },
+  ],
+  'ethereum': [
+    { year: 2023, months: { janvier: 32.7, février: 1.8, mars: 8.7, avril: 1.3, mai: -5.6, juin: 1.9, juillet: -2.3, août: -9.7, septembre: -1.2, octobre: 10.9, novembre: 11.2, décembre: 12.1 } },
+    { year: 2022, months: { janvier: -26.9, février: 8.1, mars: 11.8, avril: -16.8, mai: -29.2, juin: -44.9, juillet: 56.9, août: -7.3, septembre: -14.6, octobre: 18.0, novembre: -17.2, décembre: -5.8 } },
+    { year: 2021, months: { janvier: 78.4, février: 7.9, mars: 34.6, avril: 44.5, mai: 2.1, juin: -14.9, juillet: 11.2, août: 35.6, septembre: -13.8, octobre: 43.1, novembre: 8.0, décembre: -20.1 } },
+    { year: 2020, months: { janvier: 39.3, février: -11.0, mars: -14.3, avril: 55.6, mai: 10.1, juin: -2.1, juillet: 56.8, août: 31.0, septembre: -14.4, octobre: 6.9, novembre: 56.1, décembre: 21.0 } },
+    { year: 2019, months: { janvier: -1.9, février: 27.2, mars: 3.6, avril: 17.5, mai: 65.6, juin: 10.8, juillet: -27.5, août: -22.3, septembre: 4.8, octobre: 1.2, novembre: -18.7, décembre: -13.8 } },
+    { year: 2018, months: { janvier: 48.3, février: -21.4, mars: -56.0, avril: 71.0, mai: -14.4, juin: -21.0, juillet: -6.9, août: -34.8, septembre: -19.6, octobre: -12.4, novembre: -42.8, décembre: 16.3 } },
+    { year: 2017, months: { janvier: 31.0, février: 51.5, mars: 205.8, avril: 55.4, mai: 189.6, juin: 26.6, juillet: -25.2, août: 84.7, septembre: -21.4, octobre: 2.7, novembre: 52.5, décembre: 69.3 } },
+    { year: 2016, months: { janvier: 145.4, février: 193.3, mars: 50.8, avril: -34.8, mai: 19.3, juin: -11.6, juillet: 12.0, août: -7.5, septembre: 10.3, octobre: -18.7, novembre: -16.4, décembre: -18.8 } },
+    { year: 2015, months: { janvier: null, février: null, mars: null, avril: null, mai: null, juin: null, juillet: null, août: -54.7, septembre: -45.9, octobre: 53.6, novembre: -1.1, décembre: -0.1 } },
+  ],
+  'gold': [ // Using PAXG data as proxy
+    { year: 2023, months: { janvier: 5.6, février: -5.4, mars: 7.8, avril: 1.1, mai: -1.3, juin: -2.2, juillet: 2.4, août: -1.3, septembre: -4.8, octobre: 7.3, novembre: 2.9, décembre: 1.5 } },
+    { year: 2022, months: { janvier: -1.4, février: 6.1, mars: 2.8, avril: -2.1, mai: -3.1, juin: -2.2, juillet: -2.3, août: -3.0, septembre: -3.0, octobre: -1.8, novembre: 8.0, décembre: 3.8 } },
+    { year: 2021, months: { janvier: -2.5, février: -6.5, mars: -1.5, avril: 3.6, mai: 7.6, juin: -7.2, juillet: 2.5, août: 0.1, septembre: -3.1, octobre: 1.5, novembre: -0.4, décembre: 2.9 } },
+    { year: 2020, months: { janvier: 4.7, février: -0.2, mars: -1.5, avril: 6.9, mai: 2.8, juin: 2.3, juillet: 10.9, août: -0.4, septembre: -4.2, octobre: -0.5, novembre: -5.4, décembre: 6.3 } },
+    { year: 2019, months: { janvier: 2.9, février: 0.6, mars: -1.6, avril: -0.7, mai: 1.7, juin: 7.9, juillet: 1.4, août: 7.5, septembre: -2.8, octobre: 3.0, novembre: -3.2, décembre: 3.8 } },
+    { year: 2018, months: { janvier: 3.2, février: -2.0, mars: 0.5, avril: -0.9, mai: -1.0, juin: -3.8, juillet: -2.2, août: -2.2, septembre: -0.6, octobre: 2.0, novembre: 0.5, décembre: 4.8 } },
+    { year: 2017, months: { janvier: 5.4, février: 3.1, mars: -0.2, avril: 1.5, mai: -0.1, juin: -2.3, juillet: 2.1, août: 3.0, septembre: -3.2, octobre: -0.7, novembre: 0.3, décembre: 2.5 } },
+    { year: 2016, months: { janvier: 5.4, février: 10.8, mars: -0.4, avril: 4.6, mai: -6.0, juin: 8.8, juillet: 2.8, août: -3.2, septembre: -0.4, octobre: -3.1, novembre: -8.1, décembre: -2.1 } },
+    { year: 2015, months: { janvier: 8.4, février: -5.4, mars: -0.8, avril: -0.5, mai: -0.8, juin: -1.9, juillet: -6.6, août: 3.5, septembre: -1.7, octobre: 2.4, novembre: -6.8, décembre: -0.6 } },
+  ],
+  'nasdaq': [ // Using QQQ data as proxy for Nasdaq 100
+    { year: 2023, months: { janvier: 10.6, février: -0.6, mars: 9.4, avril: 0.5, mai: 7.6, juin: 6.5, juillet: 3.8, août: -1.5, septembre: -5.0, octobre: -2.1, novembre: 10.7, décembre: 5.5 } },
+    { year: 2022, months: { janvier: -8.5, février: -4.4, mars: 3.7, avril: -13.4, mai: -1.7, juin: -8.9, juillet: 12.6, août: -5.2, septembre: -10.5, octobre: 3.9, novembre: 5.2, décembre: -1.0 } },
+    { year: 2021, months: { janvier: 1.2, février: 1.0, mars: 0.9, avril: 5.4, mai: -1.5, juin: 6.3, juillet: 2.8, août: 4.1, septembre: -5.7, octobre: 7.3, novembre: 1.7, décembre: 0.7 } },
+    { year: 2020, months: { janvier: 2.1, février: -6.4, mars: -10.1, avril: 15.5, mai: 6.8, juin: 6.1, juillet: 6.8, août: 11.0, septembre: -5.2, octobre: -2.3, novembre: 11.1, décembre: 4.7 } },
+    { year: 2019, months: { janvier: 8.6, février: 3.4, mars: 3.9, avril: 5.2, mai: -7.9, juin: 7.4, jul: 2.2, août: -1.0, septembre: 0.5, octobre: 3.8, novembre: 3.6, décembre: 3.5 } },
+    { year: 2018, months: { janvier: 7.4, février: -1.1, mars: -3.3, avril: 0.3, mai: 5.3, juin: 0.9, juillet: 2.8, août: 5.7, septembre: -0.5, octobre: -9.2, nov: 1.6, décembre: -9.6 } },
+    { year: 2017, months: { janvier: 5.6, février: 3.8, mars: 1.9, avril: 2.7, mai: 3.2, juin: -0.9, juillet: 3.9, août: 1.9, septembre: 0.5, octobre: 3.6, nov: 1.9, décembre: 0.5 } },
+    { year: 2016, months: { janvier: -5.1, février: -1.3, mars: 6.8, avril: -2.8, mai: 3.8, juin: 0.2, juillet: 6.6, août: 1.0, septembre: 0.6, octobre: -1.9, nov: 2.9, décembre: 1.2 } },
+    { year: 2015, months: { janvier: -2.2, février: 7.1, mars: -1.5, avril: 0.9, mai: 2.6, juin: -1.7, juillet: 4.3, août: -6.9, septembre: -2.9, octobre: 11.1, nov: 0.4, décembre: -1.7 } },
+  ],
+};
